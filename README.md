@@ -6,8 +6,8 @@ Skill pro Claude Code que transforma um áudio de narração num curta animado v
 
 1. Baixe o [curta-animado.zip](https://github.com/ninja-automacoes/curta-animado/releases/latest/download/curta-animado.zip).
 2. Tenha instalados o [Python](https://www.python.org/downloads/) (3.10 a 3.13) e o [Blender](https://www.blender.org/download/), os dois grátis.
-3. Arraste o ZIP pro Claude Code e peça: "instala essa skill".
-4. Peça: "faz um curta animado com essa narração" e mande o áudio. Sem áudio, a skill ajuda com a ideia e o roteiro.
+3. Descompacte e copie a pasta `curta-animado` pra dentro de `.claude/skills`, na pasta do seu projeto.
+4. Abra o Claude Code nessa pasta e digite `/curta-animado`. Ela pergunta se você já tem o áudio; sem áudio, ajuda com a ideia e o roteiro.
 
 ## Antes de baixar
 
